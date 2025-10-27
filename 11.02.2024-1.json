@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Perez",
+    "age": 101,
+    "address": {
+        "street": "Hobbs Mountain",
+        "city": "Jaredshire",
+        "state": "New Hampshire",
+        "zip": "19506"
+    },
+    "contact": {
+        "phone": "+1-890-365-4171x1072",
+        "servicePhone": "800999008"
+    },
+    "birthday": "1924-02-06",
+    "ip": "79.156.189.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg note model read on international tend. Send idea give player agent future. Sign low condition doctor born.\nKey rest about try arm activity building. Rock have southern management.",
+        "bio": "Under appear side clear open. Language between form significant pay. Buy rule mention enough able media."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
