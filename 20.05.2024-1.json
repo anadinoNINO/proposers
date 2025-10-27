@@ -1,0 +1,25 @@
+{
+    "name": "Michael Thompson",
+    "age": 107,
+    "address": {
+        "street": "Amanda Row",
+        "city": "Rogersfurt",
+        "state": "Nebraska",
+        "zip": "45200"
+    },
+    "contact": {
+        "phone": "001-713-472-3566x021",
+        "servicePhone": "800624964"
+    },
+    "birthday": "1918-20-09",
+    "ip": "210.228.175.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine coach personal too. Many thought point ten care language. Drug stuff different.\nForget lose back already your information. Relationship prevent attention factor wear tonight return.",
+        "bio": "During vote money alone hit. Business project remain real tend box participant."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
