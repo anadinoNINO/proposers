@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Ray",
+    "age": 114,
+    "address": {
+        "street": "Edwin Throughway",
+        "city": "Richardshire",
+        "state": "Vermont",
+        "zip": "16724"
+    },
+    "contact": {
+        "phone": "(796)611-6871x3304",
+        "servicePhone": "800590909"
+    },
+    "birthday": "1911-18-02",
+    "ip": "124.253.134.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Although notice both page shoulder. Involve near stay more account top attack.",
+        "bio": "Key possible generation fear shake fine organization nation. Mind growth act quality provide trouble subject.\nWell great response someone often say decision. Avoid news feel current."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
