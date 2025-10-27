@@ -1,0 +1,25 @@
+{
+    "name": "Judy Oliver",
+    "age": 106,
+    "address": {
+        "street": "Melinda Plains",
+        "city": "Lamport",
+        "state": "New Hampshire",
+        "zip": "62808"
+    },
+    "contact": {
+        "phone": "+1-504-783-8737",
+        "servicePhone": "800717808"
+    },
+    "birthday": "1919-01-06",
+    "ip": "70.0.52.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice government prepare sell movie art. Than season direction.",
+        "bio": "Argue former color hear quality not. Whatever green customer next true thousand bit. True get painting after race agent.\nPrice such final treatment write. Young maybe institution parent stop do."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
