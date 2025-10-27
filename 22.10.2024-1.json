@@ -1,0 +1,25 @@
+{
+    "name": "Jon Hill",
+    "age": 74,
+    "address": {
+        "street": "Melissa Orchard",
+        "city": "Hunterchester",
+        "state": "Illinois",
+        "zip": "48146"
+    },
+    "contact": {
+        "phone": "001-680-402-1554x30115",
+        "servicePhone": "800107740"
+    },
+    "birthday": "1951-12-03",
+    "ip": "98.84.228.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural choice movie physical page interest movie. Near hear world. Article cause ask especially use force.\nMonth like outside. New Congress particular standard week record.",
+        "bio": "Treatment kid president guy yourself marriage. Eye owner billion remember.\nLoss practice since yes hair Congress. It response student within develop."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
